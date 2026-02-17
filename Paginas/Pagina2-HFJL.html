@@ -1,0 +1,96 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" type ="text/css" href="../Estilos/Estilo3-HFJL.css">
+    <title>Hades - Señor del Inframundo</title>
+
+</head>
+<body>
+
+<div id="portal">
+   <td><a href="file:///D:/HFJL-91B/M3-6-PagWeb/SitioWeb_Mitlog%C3%ADa_HFJL/Paginas/Pagina2-HFJL.html">☠️ Bienvenido al Inframundo ☠️</a></td>
+</div>
+
+<header>
+    <h1>☠️ Hades ☠️</h1>
+    <p>Señor del Inframundo y guardián de las almas</p>
+</header>
+
+<marquee>
+    Hades • Reino de los muertos • Riquezas subterráneas • Juicio eterno
+</marquee>
+
+<div class="contenedor">
+
+    <div class="columna">
+        <h2>Información</h2>
+        <p>
+            Hades gobierna el Inframundo, donde las almas de los muertos
+            reciben su destino eterno. No es malvado, sino justo e implacable.
+        </p>
+
+        <table>
+            <tr>
+                <th>Atributo</th>
+                <th>Detalle</th>
+            </tr>
+            <tr>
+                <td>Dominio</td>
+                <td>Inframundo</td>
+            </tr>
+            <tr>
+                <td>Símbolo</td>
+                <td>Casco de invisibilidad</td>
+            </tr>
+            <tr>
+                <td>Guardián</td>
+                <td>Cerbero</td>
+            </tr>
+        </table>
+
+        <button onclick="abrirPortal()">Abrir / Cerrar Inframundo</button>
+    </div>
+
+    <div class="columna">
+        <h2>Multimedia</h2>
+
+        <div class="media">
+            <h3>Imágen</h3>
+            <img src="../Imagenes/hades.JPG" width="640" height="360"/>
+        </div>
+
+        <div class="media">
+            <h3>Audio</h3>
+                <audio src="../Audios/hades.mp3" controls="true" autoplay="flase">
+            </audio>
+        </div>
+    </div>
+
+</div>
+
+<a href="../Indice-HFJL.html">Indice de Mitología</a>
+
+<footer>
+    <p>☠️ Página dedicada a Hades ☠️<br>
+       Proyecto de ETE de Computación: Mitología Griega<br>
+       De: Hernández Flores Jimena Lilian
+    </p>
+</footer>
+
+<script>
+    let abierto = false;
+
+    function abrirPortal() {
+        const portal = document.getElementById("portal");
+        if (!abierto) {
+            portal.style.bottom = "0";
+            abierto = true;
+        } else {
+            portal.style.bottom = "-100%";
+            abierto = false;
+        }
+    }
+</script>
+
+</body>
+</html>

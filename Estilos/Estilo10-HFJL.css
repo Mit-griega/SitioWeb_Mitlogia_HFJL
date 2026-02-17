@@ -1,0 +1,197 @@
+body{
+    margin:0;
+    font-family: Arial;
+    background: linear-gradient(to bottom,#140028,#000);
+    color:#eee;
+    overflow-x:hidden;
+}
+
+header{
+    text-align:center;
+    padding:30px;
+    background:#1b0033;
+}
+
+marquee{
+    background:#2b0057;
+    padding:10px;
+}
+
+.contenedor{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    padding:30px;
+    flex-wrap:wrap;
+}
+
+.columna{
+    background:rgba(30,0,60,0.8);
+    border-radius:15px;
+    padding:25px;
+    width:700px;
+    box-shadow:0 0 20px rgba(0,0,0,0.8);
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:15px;
+}
+
+th{
+    background:#6600cc;
+    padding:10px;
+}
+
+td{
+    background:#140028;
+    padding:10px;
+}
+
+button{
+    margin-top:20px;
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:12px;
+    font-size:16px;
+    background:#7a00cc;
+    color:white;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 15px violet;
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#1b0033;
+}
+
+.tarotActivo::before,
+.tarotActivo::after{
+    content:"🃏";
+    position:fixed;
+    font-size:40px;
+    animation:flotar 8s linear infinite;
+    pointer-events:none;
+}
+
+.tarotActivo::after{
+    left:80%;
+    animation-duration:10s;
+}
+
+.tarotActivo .contenedor::before{
+    content:"🃏";
+    position:fixed;
+    left:30%;
+    font-size:35px;
+    animation:flotar 7s linear infinite;
+}
+
+.tarotActivo .contenedor::after{
+    content:"🃏";
+    position:fixed;
+    left:60%;
+    font-size:45px;
+    animation:flotar 9s linear infinite;
+}
+
+@keyframes flotar{
+    from{
+        transform:translateY(100vh) rotate(0deg);
+        opacity:0;
+    }
+    20%{opacity:1;}
+    to{
+        transform:translateY(-120vh) rotate(360deg);
+        opacity:0;
+    }
+}
+
+a {
+            display: block;
+    text-align: center;
+    margin: 20px auto;
+    width: fit-content;
+    padding: 10px 20px;
+    background: Indigo;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 12px;
+    box-shadow: 0px 6px 12px rgba(0,0,0,0.2);
+    transition: 0.3s;
+        }
+
+.tarotActivo::before{
+    content:"";
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:radial-gradient(circle, Lavender, transparent 50%);
+    animation:niebla 5s infinite alternate;
+    pointer-events:none;
+    z-index:1;
+}
+
+@keyframes niebla{
+    from{opacity:0.2;}
+    to{opacity:0.6;}
+}
+
+.tarotActivo::after{
+    content:"🃏";
+    position:fixed;
+    left:10%;
+    font-size:40px;
+    animation:flotar1 8s linear infinite;
+    pointer-events:none;
+    z-index:3;
+}
+
+.tarotActivo .contenedor::before{
+    content:"🃏";
+    position:fixed;
+    left:40%;
+    font-size:35px;
+    animation:flotar2 10s linear infinite;
+    pointer-events:none;
+    z-index:3;
+}
+
+.tarotActivo .contenedor::after{
+    content:"🃏";
+    position:fixed;
+    left:70%;
+    font-size:45px;
+    animation:flotar3 7s linear infinite;
+    pointer-events:none;
+    z-index:3;
+}
+
+@keyframes flotar1{
+    from{transform:translateY(100vh) rotate(0deg); opacity:0;}
+    20%{opacity:1;}
+    to{transform:translateY(-120vh) rotate(360deg); opacity:0;}
+}
+
+@keyframes flotar2{
+    from{transform:translateY(120vh) rotate(0deg); opacity:0;}
+    20%{opacity:1;}
+    to{transform:translateY(-120vh) rotate(-360deg); opacity:0;}
+}
+
+@keyframes flotar3{
+    from{transform:translateY(110vh) rotate(0deg); opacity:0;}
+    20%{opacity:1;}
+    to{transform:translateY(-120vh) rotate(360deg); opacity:0;}
+}

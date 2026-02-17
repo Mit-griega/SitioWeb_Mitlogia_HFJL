@@ -1,0 +1,100 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" type ="text/css" href="../Estilos/Estilo6-HFJL.css">
+    <title>Hestia - Diosa del Hogar</title>
+
+</head>
+<body>
+
+<header>
+    <h1>🔥 Hestia 🔥</h1>
+    <p>Diosa del hogar, la familia y el fuego sagrado</p>
+</header>
+
+<marquee>
+    Hestia • Fuego eterno • Hogar • Paz • Hospitalidad
+</marquee>
+
+<div class="contenedor">
+
+    <div class="columna">
+        <h2>Información</h2>
+        <p>
+            Hestia representa la armonía del hogar y el fuego que une a la familia.
+            Es una diosa pacífica que protege la vida doméstica.
+        </p>
+
+        <table>
+            <tr>
+                <th>Atributo</th>
+                <th>Detalle</th>
+            </tr>
+            <tr>
+                <td>Dominio</td>
+                <td>Hogar y familia</td>
+            </tr>
+            <tr>
+                <td>Símbolo</td>
+                <td>Hoguera 🔥</td>
+            </tr>
+            <tr>
+                <td>Virtud</td>
+                <td>Hospitalidad</td>
+            </tr>
+        </table>
+
+        <button onclick="encenderFuego()">Encender / Apagar fuego</button>
+
+        <div id="fuego"></div>
+    </div>
+
+    <div class="columna">
+        <h2>Multimedia</h2>
+
+        <div class="media">
+            <h3>Video</h3>
+            <iframe src="../Videos/Hestia.mp4" width="640" height="360"></iframe>
+        </div>
+    </div>
+
+</div>
+
+<a href="../Indice-HFJL.html">Indice de Mitología</a>
+
+<footer>
+    <p>🔥 Página dedicada a Hestia 🔥<br>
+       Proyecto de ETE de Computación: Mitología Griega<br>
+       De: Hernández Flores Jimena Lilian</p>
+</footer>
+
+<script>
+let fuegoEncendido = false;
+
+function encenderFuego() {
+    const fuego = document.getElementById("fuego");
+    const elementos = document.querySelectorAll(".columna, table, header, footer");
+
+    if (!fuegoEncendido) {
+        fuego.style.opacity = "1";
+
+        elementos.forEach(el => {
+            el.classList.add("brilloActivo");
+        });
+
+        fuegoEncendido = true;
+    } 
+    else {
+        fuego.style.opacity = "0.2";
+
+        elementos.forEach(el => {
+            el.classList.remove("brilloActivo");
+        });
+
+        fuegoEncendido = false;
+    }
+}
+</script>
+
+</body>
+</html>

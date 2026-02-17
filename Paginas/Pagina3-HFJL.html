@@ -1,0 +1,90 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" type ="text/css" href="../Estilos/Estilo4-HFJL.css">
+    <title>Poseidón - Dios del Mar</title>
+
+</head>
+<body>
+
+<div id="ola">
+    🌊 No solo gobernaba las aguas con su tridente, sino que también era el causante de terremotos y el creador de los caballos, con un carácter muy explosivo 🌊
+</div>
+
+<header>
+    <h1>🔱 Poseidón 🔱</h1>
+    <p>Dios del mar, terremotos y caballos</p>
+</header>
+
+<marquee>
+    Poseidón • Señor de los océanos • Tridente divino • Fuerza indomable
+</marquee>
+
+<div class="contenedor">
+
+    <div class="columna">
+        <h2>Información</h2>
+        <p>
+            Poseidón gobierna los mares y las profundidades.
+            Puede provocar tormentas, maremotos o calmas absolutas.
+        </p>
+
+        <table>
+            <tr>
+                <th>Atributo</th>
+                <th>Detalle</th>
+            </tr>
+            <tr>
+                <td>Dominio</td>
+                <td>Mar y océanos</td>
+            </tr>
+            <tr>
+                <td>Símbolo</td>
+                <td>Tridente 🔱</td>
+            </tr>
+            <tr>
+                <td>Animal</td>
+                <td>Caballo</td>
+            </tr>
+        </table>
+
+        <button onclick="invocarOla()">Invocar marea</button>
+    </div>
+
+    <div class="columna">
+        <h2>Multimedia</h2>
+
+        <div class="media">
+            <h3>Video</h3>
+            <iframe src="../Videos/Poseidon.mp4" width="640" height="360"></iframe>
+        </div>
+    </div>
+
+</div>
+
+<a href="../Indice-HFJL.html">Indice de Mitología</a>
+
+<footer>
+    <p>🔱 Página dedicada a Poseidón 🔱<br>
+       Proyecto de ETE de Computación: Mitología Griega<br>
+       De: Hernández Flores Jimena Lilian</p>
+</footer>
+
+<script>
+    let mareaAlta = false;
+
+    function invocarOla() {
+        const ola = document.getElementById("ola");
+
+        if (!mareaAlta) {
+            ola.style.bottom = "0";
+            mareaAlta = true;
+        } else {
+            ola.style.bottom = "-100%";
+            mareaAlta = false;
+        }
+    }
+</script>
+
+</body>
+</html>

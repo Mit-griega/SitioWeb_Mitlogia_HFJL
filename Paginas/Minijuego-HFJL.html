@@ -1,0 +1,161 @@
+<html>
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" type ="text/css" href="../Estilos/Estilo11-HFJL.css">
+<title>Minijuego Dioses Griegos</title>
+</head>
+
+<body>
+
+<h1>⚡ Adivina el dios griego ⚡</h1>
+
+<div id="caja">
+    <p id="pista">Presiona empezar para jugar</p>
+    <div id="opciones"></div>
+    <button id="startBtn" onclick="nuevo()">Empezar</button>
+    <p id="resultado"></p>
+
+    <p>Puntos: <span id="puntos">0</span></p>
+    <p>Vidas: <span id="vidas">3</span> ❤️</p>
+    
+    <button id="restartBtn" onclick="reiniciar()"
+    style="display:none;">
+    Jugar otra vez
+    </button>
+
+<div class="media">
+            <h3>Audio</h3>
+                <audio src="../Audios/Minijuego_Song.mp3" controls="true" autoplay="flase">
+            </audio>
+        </div>
+</div>
+
+<br><br><a href="../Indice-HFJL.html">Indice de Mitología</a><br><br>
+
+<footer>
+    <p>📜🏛️ Minijuego Olímpico 📜🏛️<br>
+       Proyecto de ETE de Computación: Mitología Griega<br>
+       De: Hernández Flores Jimena Lilian</p>
+</footer>
+
+
+<script>
+let dioses = [
+{nombre:"Zeus", pista:"Rey del Olimpo, controla rayos y tormentas"},
+{nombre:"Hades", pista:"Gobierna el inframundo"},
+{nombre:"Poseidón", pista:"Dios del mar y los terremotos"},
+{nombre:"Demeter", pista:"Diosa de la agricultura"},
+{nombre:"Hestia", pista:"Diosa del hogar y el fuego sagrado"},
+{nombre:"Hera", pista:"Reina de los dioses y del matrimonio"},
+{nombre:"Atenea", pista:"Diosa de la sabiduría y estrategia"},
+{nombre:"Apolo", pista:"Dios del sol, música y profecía"},
+{nombre:"Hekate", pista:"Diosa de la magia y lo oculto"},
+{nombre:"Hefesto", pista:"Primer esposo de Afrodita"},
+{nombre:"Zeus", pista:"Hijo menor de Cronos"},
+{nombre:"Hades", pista:"Raptó a Persefone"},
+{nombre:"Poseidón", pista:"Padre de Polifemo"},
+{nombre:"Demeter", pista:"A este dios lo representan las espigas de trigo"},
+{nombre:"Hestia", pista:"Representa la estabilidad y la armonía del hogar"},
+{nombre:"Hera", pista:"El nombre de Heracles es en su honor"},
+{nombre:"Atenea", pista:"Es representada por el búho"},
+{nombre:"Apolo", pista:"Es gemelo de Artemisa"},
+{nombre:"Hekate", pista:"Se le asocia con la luna y las sombras"},
+{nombre:"Hefesto", pista:"Fabricó el palacio del Olimpo"},
+{nombre:"Zeus", pista:"Padre de Perseo"},
+{nombre:"Hades", pista:"Su contraparte en la mitología romana es Plutón"},
+{nombre:"Poseidón", pista:"Consorte principal fue Anfítrite"},
+{nombre:"Demeter", pista:"Madre de Pluto, dios de la riqueza agrícola"},
+{nombre:"Hestia", pista:"su contraparte es la diosa Vesta"},
+{nombre:"Hera", pista:"Fue criada por los titanes Océano y Tetis"},
+{nombre:"Atenea", pista:"Ayudó a Odiseo en sus hazañas"},
+{nombre:"Apolo", pista:"Venció a la serpiente Pitón"},
+{nombre:"Hekate", pista:"Considerada guía espiritual en la transición"},
+{nombre:"Hefesto", pista:"Fue arrojado del Olimpo por Hera"}
+];
+
+let disponibles = [...dioses];
+let actual;
+let puntos = 0;
+let vidas = 3;
+
+function mezclar(array){
+    return array.sort(()=>Math.random()-0.5);
+}
+
+function nuevo(){
+
+    document.getElementById("startBtn").style.display = "none";
+
+    if(vidas <= 0){
+    document.getElementById("pista").textContent="💀 GAME OVER";
+    document.getElementById("opciones").innerHTML="";
+    document.getElementById("resultado").textContent="Puntaje final: "+puntos;
+    document.getElementById("restartBtn").style.display="inline-block";
+    return;
+}
+
+    if(disponibles.length === 0){
+    document.getElementById("pista").textContent="🏆 ¡Ganaste! Adivinaste todos";
+    document.getElementById("opciones").innerHTML="";
+    document.getElementById("resultado").textContent="Puntos: "+puntos;
+    document.getElementById("restartBtn").style.display="inline-block";
+    return;
+}
+
+    document.getElementById("resultado").textContent="";
+
+    let index = Math.floor(Math.random()*disponibles.length);
+    actual = disponibles[index];
+    disponibles.splice(index,1);
+
+    document.getElementById("pista").textContent="Pista: "+actual.pista;
+
+    let opciones = mezclar([...dioses]).slice(0,4);
+    if(!opciones.includes(actual)){
+        opciones[0]=actual;
+    }
+    opciones = mezclar(opciones);
+
+    let html="";
+    opciones.forEach(d=>{
+        html+=`<button onclick="verificar('${d.nombre}')">${d.nombre}</button>`;
+    });
+
+    document.getElementById("opciones").innerHTML=html;
+}
+
+function verificar(nombre){
+
+    if(nombre===actual.nombre){
+        document.getElementById("resultado").textContent="✨ Correcto";
+        puntos++;
+    }else{
+        vidas--;
+        document.getElementById("vidas").textContent = vidas;
+        document.getElementById("resultado").textContent=
+        "❌ Era "+actual.nombre+" | Vidas: "+vidas+" ❤️";
+    }
+
+    document.getElementById("puntos").textContent=puntos;
+
+    setTimeout(nuevo,1000);
+}
+
+function reiniciar(){
+    disponibles = [...dioses];
+    puntos = 0;
+    vidas = 3;
+
+    document.getElementById("puntos").textContent = puntos;
+    document.getElementById("vidas").textContent = vidas;
+    document.getElementById("resultado").textContent="";
+    document.getElementById("restartBtn").style.display="none";
+    document.getElementById("startBtn").style.display="inline-block";
+    document.getElementById("pista").textContent="Presiona empezar para jugar";
+    document.getElementById("opciones").innerHTML="";
+}
+
+</script>
+
+</body>
+</html>

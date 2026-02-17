@@ -1,0 +1,147 @@
+body{
+    margin:0;
+    font-family:Arial;
+    background:linear-gradient(to bottom,#2b0f00,#000);
+    color:#ffd9b3;
+    overflow-x:hidden;
+}
+
+header{
+    text-align:center;
+    padding:30px;
+    background:linear-gradient(to right,#661a00,#cc3300);
+    color:white;
+}
+
+marquee{
+    background:#993300;
+    padding:10px;
+    font-weight:bold;
+}
+
+.contenedor{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    padding:30px;
+    flex-wrap:wrap;
+}
+
+.columna{
+    background:rgba(40,10,0,0.85);
+    border-radius:15px;
+    padding:25px;
+    width:650px;
+    box-shadow:0 0 25px rgba(0,0,0,0.8);
+    border:1px solid #ff6600;
+}
+
+.columna h2{
+    text-align:center;
+    color:#ff944d;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:15px;
+}
+
+th{
+    background:#cc3300;
+    padding:10px;
+    color:white;
+}
+
+td{
+    background:#331100;
+    padding:10px;
+}
+
+button{
+    margin-top:20px;
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:12px;
+    font-size:16px;
+    font-weight:bold;
+    background:linear-gradient(to right,#ff6600,#ff3300);
+    color:white;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 20px orange;
+}
+
+iframe{
+    border-radius:12px;
+    border:2px solid #ff6600;
+}
+
+a{
+    display:block;
+    text-align:center;
+    margin:20px auto;
+    width:fit-content;
+    padding:10px 20px;
+    background:#cc3300;
+    color:white;
+    text-decoration:none;
+    border-radius:12px;
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#1a0000;
+    margin-top:20px;
+}
+
+.forjaHefesto{
+    background: radial-gradient(circle,#000,#1a0000,#000);
+    animation:latidoForja 1s infinite alternate;
+}
+
+@keyframes latidoForja{
+    from{box-shadow: inset 0 0 0px Orange;}
+    to{box-shadow: inset 0 0 120px Orange;}
+}
+
+.forjaHefesto::before{
+    content:"";
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    opacity:0;
+    animation:golpeLuz 1.2s infinite;
+    pointer-events:none;
+}
+
+@keyframes golpeLuz{
+    0%{opacity:0;}
+    40%{opacity:0.7;}
+    100%{opacity:0;}
+}
+
+.forjaHefesto .contenedor::after{
+    content:"🔨";
+    position:fixed;
+    left:50%;
+    bottom:10%;
+    transform:translateX(-50%);
+    font-size:100px;
+    animation:martillar 2s infinite;
+    pointer-events:none;
+}
+
+@keyframes martillar{
+    0%{transform:translateX(-50%) rotate(0deg);}
+    50%{transform:translateX(-50%) rotate(-20deg);}
+    100%{transform:translateX(-50%) rotate(0deg);}
+}

@@ -1,0 +1,87 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" type="text/css" href="../Estilos/Estilo9-HFJL.css">
+    <title>Apolo - Dios de la Luz</title>
+</head>
+
+<body>
+
+<header>
+    <h1>☀️ Apolo ☀️</h1>
+    <p>Dios de la luz, la música, la profecía y la medicina</p>
+</header>
+
+<marquee>
+    Apolo • Luz • Música • Profecía • Medicina • Arte
+</marquee>
+
+<div class="contenedor" id="zonaSolar">
+
+    <div class="rejilla"></div>
+
+    <div class="columna">
+        <h2>Información</h2>
+        <p>
+            Apolo es uno de los dioses olímpicos más importantes.
+            Representa la luz del sol, la armonía, la música y la profecía.
+            También es protector de las artes y la salud.
+        </p>
+
+        <table>
+            <tr>
+                <th>Atributo</th>
+                <th>Detalle</th>
+            </tr>
+            <tr>
+                <td>Dominio</td>
+                <td>Luz y música</td>
+            </tr>
+            <tr>
+                <td>Símbolo</td>
+                <td>Lira 🎶</td>
+            </tr>
+            <tr>
+                <td>Arma</td>
+                <td>Arco y flechas 🏹</td>
+            </tr>
+        </table>
+
+        <button onclick="activarLuzSolar()">Activar / Desactivar modo luz solar</button>
+    </div>
+
+    <div class="columna">
+        <h2>Multimedia</h2>
+
+        <div class="media">
+            <div class="media">
+            <h3>Imágen</h3>
+            <img src="../Imagenes/Apolo.JPG" width="360" height="500"/>
+        </div>
+
+        <div class="media">
+            <h3>Audio</h3>
+                <audio src="../Audios/Apolo.mp3" controls="true" autoplay="flase">
+            </audio>
+        </div>
+        </div>
+    </div>
+
+</div>
+
+<a href="../Indice-HFJL.html">Indice de Mitología</a>
+
+<footer>
+    <p>☀️ Página dedicada a Apolo ☀️<br>
+       Proyecto de ETE de Computación: Mitología Griega<br>
+       De: Hernández Flores Jimena Lilian</p>
+</footer>
+
+<script>
+    function activarLuzSolar() {
+        document.getElementById("zonaSolar").classList.toggle("solar");
+    }
+</script>
+
+</body>
+</html>

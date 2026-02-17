@@ -1,0 +1,120 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" type ="text/css" href="../Estilos/Estilo5-HFJL.css">
+    <title>Deméter - Diosa de la Agricultura</title>
+
+</head>
+<body>
+
+<header>
+    <h1>🌾 Deméter 🌾</h1>
+    <p>Diosa griega de la agricultura y la fertilidad</p>
+</header>
+
+<marquee behavior="scroll" direction="left">
+    Deméter • La madre de Perséfone • Protectora de las cosechas • Diosa de la tierra fértil
+</marquee>
+
+<div class="contenedor">
+
+    <div class="columna">
+        <h2>Información General</h2>
+        <p>
+            Deméter es la diosa griega de la agricultura, las estaciones y la fertilidad
+            de la tierra. Su estado de ánimo influye directamente en el crecimiento de
+            los cultivos.
+        </p>
+
+        <table>
+            <tr>
+                <th>Atributo</th>
+                <th>Descripción</th>
+            </tr>
+            <tr>
+                <td>Dominio</td>
+                <td>Agricultura y cosechas</td>
+            </tr>
+            <tr>
+                <td>Hija</td>
+                <td>Perséfone</td>
+            </tr>
+            <tr>
+                <td>Símbolos</td>
+                <td>Espigas, antorchas</td>
+            </tr>
+        </table>
+
+        <button onclick="mostrarExtra()">Ver datos curiosos</button>
+        <p id="extra" class="oculto">
+            🌱 Origen de las estaciones: La tristeza de Deméter al perder a Perséfone cada año   provoca el otoño y el invierno, mientras que su alegría al volverla a ver trae la primavera y el verano.<br><br>
+🌱 Diosa multifacética: Además de la agricultura, era considerada diosa de la salud, el nacimiento y el matrimonio.<br><br>
+🌱 Atributos y símbolos: Se le representa con espigas de trigo, la adormidera (amapola), antorchas o el cuerno de la abundancia.<br><br>
+🌱 Culto en Arcadia: En esta región, se la representaba a veces con cabeza de caballo y era conocida como "Deméter Negra" (Melaina), asociándola también con la muerte y el renacimiento.<br><br>
+🌱 Viajera en dragones: Aunque solía representarse con un carro, algunos mitos indican que viajaba en un carro tirado por dragones, como el que prestó a Triptólemo para enseñar la agricultura.<br><br>
+🌱 Identidad romana: En la mitología romana, su equivalente es la diosa Ceres.<br><br>
+🌱 Incidente con Demofonte: Disfrazada de anciana, intentó hacer inmortal al niño Demofonte poniéndolo en el fuego, pero la madre lo impidió. 
+        </p>
+    </div>
+
+    <div class="columna">
+        <h2>Galería Multimedia</h2>
+
+        <div class="media">
+            <h3>Imágen</h3>
+            <img src="../Imagenes/Demeter.JPG" width="640" height="360"/>
+        </div>
+
+        <div class="media">
+            <h3>Audio</h3>
+                <audio src="../Audios/Demeterr.mp3" controls="true" autoplay="flase">
+            </audio>
+        </div>
+    </div>
+
+</div>
+
+<a href="../Indice-HFJL.html">Indice de Mitología</a>
+
+<footer>
+    <p>Página creada sobre Deméter 🌾<br>
+       Proyecto de ETE de Computación: Mitología Griega<br>
+       De: Hernández Flores Jimena Lilian</p>
+</footer>
+
+<script>
+function mostrarExtra() {
+    var texto = document.getElementById("extra");
+    texto.classList.toggle("oculto");
+
+    document.body.classList.add("florecer");
+    setTimeout(() => {
+        document.body.classList.remove("florecer");
+    }, 1000);
+
+    for (let i = 0; i < 20; i++) {
+        crearHoja();
+    }
+}
+
+function crearHoja() {
+    const hoja = document.createElement("div");
+    hoja.classList.add("hoja");
+
+    const hojas = ["🌿","🍃","🌱","🌾","🌸"];
+    hoja.innerHTML = hojas[Math.floor(Math.random()*hojas.length)];
+
+    hoja.style.left = Math.random() * window.innerWidth + "px";
+    hoja.style.animationDuration = (Math.random() * 3 + 2) + "s";
+    hoja.style.fontSize = (Math.random() * 20 + 15) + "px";
+
+    document.body.appendChild(hoja);
+
+    setTimeout(() => {
+        hoja.remove();
+    }, 5000);
+}
+</script>
+
+</body>
+</html>

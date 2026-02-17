@@ -1,0 +1,252 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" type ="text/css" href="./Estilos/Estilo1-HFJL.css">
+    <title>Mitología Griega</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel&family=Roboto&family=Playfair+Display&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<audio id="musica" loop>
+  <source src="./Audios/olimpoo.mp3" type="audio/mpeg">
+</audio>
+
+<div id="intro">
+  <h1 class="tituloIntro">Las puertas del Olimpo se abren solo para los elegidos...</h1>
+  <button onclick="entrarOlimpo()">Entrar al Olimpo</button>
+</div>
+
+<div id="pagina" style="opacity:0; pointer-events:none;">
+
+<header>
+    <h1>🏺 Mitología Griega 🏺</h1>
+    <marquee behavior="alternate">Bienvenido al mundo de los dioses del Olimpo</marquee>
+</header>
+
+<div class="contenedor">
+
+    <div class="caja">
+        <h2 class="titulo">¿Qué es la mitología griega?</h2>
+        <p>
+            La <span class="destacado">mitología griega</span> es el conjunto de mitos, leyendas y relatos religiosos de la antigua Grecia que explicaban el origen del mundo, los fenómenos naturales y la vida de los dioses del Olimpo, héroes y monstruos. Estas historias, inicialmente transmitidas oralmente, definieron la cosmovisión, los valores y las prácticas rituales de los antiguos griegos, influyendo profundamente en la cultura occidental. 
+        </p>
+    </div>
+
+<div class="caja">
+        <h2 class="titulo">Imagen representativa de poseidon</h2>
+        <p align="center">
+        <img src="./Imagenes/poseidon - copia.PNG"/>
+        </p>
+    </div>
+
+    <div class="caja">
+        <h2 class="titulo">Algunos Dioses Olímpicos Principales</h2>
+                        <p>¡Has click en el nombre de tu dios preferido para ver un poco mas de información!
+                        </p>
+
+        <h2>Buscar dios🔎</h2>
+        <input type="text" id="buscador" placeholder="Escribe un dios..." onkeyup="buscarDios()">
+
+        <table>
+            <tr>
+                <th>Dios</th>
+                <th>Dominio</th>
+                <th>Símbolo</th>
+            </tr>
+            <tr>
+                <td><a href="file:///D:/HFJL-91B/M3-6-PagWeb/SitioWeb_Mitlog%C3%ADa_HFJL/Paginas/Pagina1-HFJL.html">Zeus</a></td>
+                <td>Cielo y trueno</td>
+                <td>Rayo<br><iframe src="./Videos/Rayo.mp4" width="240" height="150"></iframe></td>
+            </tr>
+            <tr>
+                <td><a href="file:///D:/HFJL-91B/M3-6-PagWeb/SitioWeb_Mitlog%C3%ADa_HFJL/Paginas/Pagina2-HFJL.html">Hades</a></td>
+                <td>Averno</td>
+                <td>Cetro o Cornucopia<br><img src="./Imagenes/Cetro.JPG" width="150" height="240"/></td>
+            </tr>
+            <tr>
+                <td><a href="file:///D:/HFJL-91B/M3-6-PagWeb/SitioWeb_Mitlog%C3%ADa_HFJL/Paginas/Pagina3-HFJL.html">Poseidón</a></td>
+                <td>Mar</td>
+                <td>Tridente<br><img src="./Imagenes/Tridente.JPG" width="150" height="240"/></td>
+            </tr>
+            <tr>
+                <td><a href="file:///D:/HFJL-91B/M3-6-PagWeb/SitioWeb_Mitlog%C3%ADa_HFJL/Paginas/Pagina4-HFJL.html">Deméter</a></td>
+                <td>Agricultura</td>
+                <td>Espigas de trigo<br><iframe src="./Videos/Trigo.mp4" width="240" height="150"></iframe></td>
+            </tr>
+            <tr>
+                <td><a href="file:///D:/HFJL-91B/M3-6-PagWeb/SitioWeb_Mitlog%C3%ADa_HFJL/Paginas/Pagina5-HFJL.html">Hestia</a></td>
+                <td>Fuego y hogar</td>
+                <td>Fuego Sagrado<br><iframe src="./Videos/Fuego.mp4" width="240" height="150"></iframe></td>
+            </tr>
+            <tr>
+                <td><a href="file:///D:/HFJL-91B/M3-6-PagWeb/SitioWeb_Mitlog%C3%ADa_HFJL/Paginas/Pagina6-HFJL.html">Hera</a></td>
+                <td>Matrimonio y parto</td>
+                <td>Pavo Real<br><iframe src="./Videos/Pavoreal.mp4" width="240" height="150"></iframe></td>
+            </tr>
+            <tr>
+                <td><a href="file:///D:/HFJL-91B/M3-6-PagWeb/SitioWeb_Mitlog%C3%ADa_HFJL/Paginas/Pagina7-HFJL.html">Atenea</a></td>
+                <td>Sabiduría</td>
+                <td>Búho<br><iframe src="./Videos/Buho.mp4" width="240" height="150"></iframe></td>
+            </tr>
+            <tr>
+                <td><a href="file:///D:/HFJL-91B/M3-6-PagWeb/SitioWeb_Mitlog%C3%ADa_HFJL/Paginas/Pagina8-HFJL.html">Apolo</a></td>
+                <td>Luz y Música</td>
+                <td>Lira<br><img src="./Imagenes/lira.JPG" width="150" height="240"/></td>
+            </tr>
+            <tr>
+                <td><a href="file:///D:/HFJL-91B/M3-6-PagWeb/SitioWeb_Mitlog%C3%ADa_HFJL/Paginas/Pagina9-HFJL.html">Hécate</a></td>
+                <td>Magia</td>
+                <td>Antorchas<br><img src="./Imagenes/Antorcha.JPG" width="150" height="240"/></td>
+            </tr>
+<tr>
+                <td><a href="file:///D:/HFJL-91B/M3-6-PagWeb/SitioWeb_Mitlog%C3%ADa_HFJL/Paginas/Pagina10-HFJL.html">Hefesto</a></td>
+                <td>Fuego y forja</td>
+                <td>Volcanes<br><iframe src="./Videos/Volcanes.mp4" width="240" height="150"></iframe></td>
+            </tr>
+
+
+        </table>
+    </div>
+
+    <marquee direction="right" scrollamount="10">
+        ⚡ Zeus gobierna el Olimpo y es considerado El Padre de los Dioses ⚡
+    </marquee><br><br>
+
+<div class="caja">
+        <h2 class="titulo" align="center">Curiosidades y minijuegos Olímpicos</h2>
+        <div class="centro">
+    <a href="Paginas/Minijuego-HFJL.html" class="botonJuego">
+        🎮 Jugar minijuego olímpico
+    </a>
+</div><br>
+        
+        <p align="center">¿Qué dios te representa? ¡Has click en el botton y descubrelo ahora!</p>
+        <div class="centro">
+        <a class="botonJuego"><button onclick="diosRandom()">Descubrir</button>
+        <p id="resultadoDios" align="center"></p></a><br><br>
+        </div>
+
+        <p align="center">Consultar al oráculo ✨🔮 Conoce lo que los dioses quieren contarte🪄</p>
+        <div class="centro">
+        <a class="botonJuego"><button onclick="oraculo()">Preguntar</button>
+        <p id="mensajeOraculo" align="center"></p></a>
+    </div>
+    </div>
+
+    <div class="caja">
+        <h2 class="titulo">Fuentes</h2>
+        <p>1. Fuente Primaria Clásica (Traducción Académica):
+   Hesíodo. (2006). Teogonía: El origen de los dioses (A. Pérez Jiménez & A. Martínez Díez, Trad.). Alianza Editorial. (Trabajo original publicado ca. 700 a.C.).<br><br>
+2. Enciclopedia de Referencia Académica:
+   Grimal, P. (2009). Diccionario de mitología griega y romana (F. Payarols, Trad.; 3ª ed.). Paidós. (Trabajo original publicado 1951).<br><br>
+3. Estudio Académico Especializado:
+   Graves, R. (2012). Los mitos griegos (2 vols., L. Echávarri, Trad.). Alianza Editorial. (Trabajo original publicado 1955).<br><br>
+4. Recurso Digital Académico de Acceso Abierto:
+   Theoi Project. (2000-2023). Greek mythology. https://www.theoi.com/.<br><br>
+5. Compilación Académica Contemporánea:
+   García Gual, C. (2017). Diccionario de mitos. Siglo XXI de España Editores.<br><br>
+6. Las imágenes y videos utilizados en este trabajo fueron obtenidas de Pixabay (https://pixabay.com).
+                        </p>
+    </div>
+
+<div class="caja">
+        <p align="center">Con este botón puedes reiniciar el navegador y reaparecer el Intro</p>
+        <p align="center"><a class="botonJuego"><button onclick="reiniciarOlimpo()">Reiniciar Intro</button></a></p>
+    </div>
+
+</div>
+
+<footer>
+    <p>Proyecto de ETE de Computación: Mitología Griega<br>
+       De: Hernández Flores Jimena Lilian</p>
+</footer>
+
+</div>
+
+<script>
+function buscarDios() {
+  let input = document.getElementById("buscador").value.toLowerCase();
+  let filas = document.querySelectorAll("table tr");
+
+  filas.forEach((fila, index) => {
+    if(index === 0) return; // no oculta encabezado
+    let texto = fila.textContent.toLowerCase();
+    fila.style.display = texto.includes(input) ? "" : "none";
+  });
+}
+</script>
+
+<script>
+function diosRandom(){
+  let dioses = [
+    "⚡ Zeus - Poder y liderazgo",
+    "🌊 Poseidón - Fuerza emocional",
+    "💀 Hades - Misterio y profundidad",
+    "🦉 Atenea - Inteligencia",
+    "🌿 Demeter - Protección y florecimiento",
+    "☀️ Apolo - Talento y luz",
+    "🔥 Hestia - Justicia y paz",
+    "👑 Hera - Lealtad y liderazgo",
+    "🔮 Hécate - Misterio y magia",
+    "🔨 Hefesto - Resiliencia y fuerza"
+  ];
+
+  let random = Math.floor(Math.random()*dioses.length);
+  document.getElementById("resultadoDios").innerHTML = dioses[random];
+}
+</script>
+
+<script>
+function oraculo(){
+  let mensajes = [
+    "Zeus te observa👁️",
+    "Un cambio poderoso se acerca⭐",
+    "Los dioses están de tu lado🏆",
+    "Cuidado con tus decisiones🚨",
+    "La suerte te favorece hoy🎯",
+    "Atenea te dará sabiduría🧠",
+    "Hades conoce tus secretos🤫"
+  ];
+
+  let random = Math.floor(Math.random()*mensajes.length);
+  document.getElementById("mensajeOraculo").innerHTML = mensajes[random];
+}
+</script>
+
+<script>
+ function entrarOlimpo(){
+ localStorage.setItem("olimpoEntrado","si");
+ document.getElementById("intro").style.display="none";
+ let pag = document.getElementById("pagina");
+ pag.style.opacity="1";
+ pag.style.pointerEvents="auto";
+ document.getElementById("musica").play();
+}
+</script>
+
+<script>
+window.onload = function(){
+
+ let entro = localStorage.getItem("olimpoEntrado");
+ if(entro === "si"){
+   document.getElementById("intro").style.display="none";
+
+   let pag = document.getElementById("pagina");
+   pag.style.opacity="1";
+   pag.style.pointerEvents="auto";
+ }
+
+};
+</script>
+
+<script>
+function reiniciarOlimpo(){
+localStorage.removeItem("olimpoEntrado");
+location.reload();
+}
+</script>
+
+</body>
+</html>

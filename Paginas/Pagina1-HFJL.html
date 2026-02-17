@@ -1,0 +1,92 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" type ="text/css" href="../Estilos/Estilo2-HFJL.css">
+    <title>Zeus - Dios del Olimpo</title>
+
+</head>
+<body>
+
+<div id="rayo"></div>
+
+<header>
+    <h1>⚡ Zeus ⚡</h1>
+    <p>Rey de los dioses del Olimpo</p>
+</header>
+
+<marquee>
+    Zeus • Dios del cielo • Señor del rayo • Gobernante del Olimpo
+</marquee>
+
+<div class="contenedor">
+
+    <div class="columna">
+        <h2>Información</h2>
+        <p>
+            Zeus es el dios supremo del Olimpo, controlador del cielo,
+            los rayos y el orden divino. Castiga a los mortales y dioses
+            que rompen las leyes.
+        </p>
+
+        <table>
+            <tr>
+                <th>Atributo</th>
+                <th>Detalle</th>
+            </tr>
+            <tr>
+                <td>Dominio</td>
+                <td>Cielo y tormentas</td>
+            </tr>
+            <tr>
+                <td>Símbolo</td>
+                <td>Rayo ⚡</td>
+            </tr>
+            <tr>
+                <td>Monte</td>
+                <td>Olimpo</td>
+            </tr>
+        </table>
+
+        <br><br><button onclick="invocarRayo()">Invocar rayo</button>
+        <audio id="Trueno" src="../Audios/Trueno.mp3"></audio>
+        <div id="flash"></div>
+    </div>
+
+    <div class="columna">
+        <h2>Multimedia</h2>
+
+        <div class="media">
+            <h3>Video</h3>
+                <iframe src="../Videos/Zeus.mp4" width="640" height="360"></iframe>
+        </div>
+    </div>
+
+</div>
+
+<a href="../Indice-HFJL.html">Indice de Mitología</a><br><br>
+
+<footer>
+    <p>⚡ Página dedicada a Zeus ⚡<br>
+       Proyecto de ETE de Computación: Mitología Griega<br>
+       De: Hernández Flores Jimena Lilian
+    </p>
+</footer>
+
+<script>
+
+    function invocarRayo() {
+        const audio = document.getElementById("Trueno");
+        audio.currentTime = 0;
+        audio.play();
+        
+        const flash = document.getElementById("flash");
+        flash.classList.add("activo");
+
+        setTimeout(() => {
+            flash.classList.remove("activo");
+        }, 120);
+    }
+</script>
+
+</body>
+</html>

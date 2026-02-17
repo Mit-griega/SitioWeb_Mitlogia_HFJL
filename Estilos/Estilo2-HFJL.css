@@ -1,0 +1,133 @@
+        body {
+            font-family: "Trebuchet MS", sans-serif;
+            background: linear-gradient(#0f2027, #203a43, #2c5364);
+            color: white;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            text-align: center;
+            padding: 30px;
+            background-color: #1c1c1c;
+            animation: aparecer 2s ease;
+        }
+
+        @keyframes aparecer {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        marquee {
+            background-color: #f1c40f;
+            color: black;
+            padding: 10px;
+            font-weight: bold;
+        }
+
+        .contenedor {
+            display: flex;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .columna {
+            width: 50%;
+            background-color: rgba(0,0,0,0.5);
+            padding: 20px;
+            border-radius: 10px;
+            animation: flotar 4s infinite alternate;
+        }
+
+        @keyframes flotar {
+            from { transform: translateY(0); }
+            to { transform: translateY(10px); }
+        }
+
+        h2 {
+            color: #f1c40f;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            border: 2px solid #f1c40f;
+            padding: 8px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #f39c12;
+            color: black;
+        }
+
+        .media {
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        button {
+            background-color: #f1c40f;
+            color: black;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background-color: #f39c12;
+        }
+
+        #rayo {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: white;
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: #1c1c1c;
+        }
+
+        a {
+            display: block;
+            text-align: center;
+            margin: 20px auto;
+            width: fit-content;
+            padding: 10px 20px;
+            background: #f39c12;
+            color: Black;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 12px;
+            box-shadow: 0px 6px 12px rgba(0,0,0,0.2);
+            transition: 0.3s;
+        }
+
+        #flash{
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: white;
+            opacity: 0;
+            pointer-events: none;
+            z-index: 999999;
+        }
+
+        #flash.activo{
+            opacity: 0.8;
+        }

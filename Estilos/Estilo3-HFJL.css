@@ -1,0 +1,122 @@
+        body {
+            font-family: "Verdana", sans-serif;
+            background: radial-gradient(circle, #1a1a1a, #000);
+            color: #e0e0e0;
+            margin: 0;
+        }
+
+        header {
+            text-align: center;
+            padding: 30px;
+            background-color: #0b0b0b;
+            animation: surgir 2s ease;
+        }
+
+        @keyframes surgir {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        marquee {
+            background-color: #3b003b;
+            color: #c77dff;
+            padding: 10px;
+            font-weight: bold;
+        }
+
+        .contenedor {
+            display: flex;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .columna {
+            width: 50%;
+            background-color: rgba(30, 0, 30, 0.6);
+            padding: 20px;
+            border-radius: 10px;
+            animation: latido 5s infinite;
+        }
+
+        @keyframes latido {
+            0% { box-shadow: 0 0 5px #6a0dad; }
+            50% { box-shadow: 0 0 20px #9b5de5; }
+            100% { box-shadow: 0 0 5px #6a0dad; }
+        }
+
+        h2 {
+            color: #c77dff;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            border: 2px solid #9b5de5;
+            padding: 8px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #6a0dad;
+        }
+
+        .media {
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        button {
+            background-color: #6a0dad;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background-color: #9b5de5;
+        }
+
+        #portal {
+            position: fixed;
+            bottom: -100%;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle, #4b0082, #000);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2em;
+            transition: bottom 1s ease;
+            z-index: 10;
+        }
+
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: #0b0b0b;
+        }
+
+        a {
+            display: block;
+            text-align: center;
+            margin: 20px auto;
+            width: fit-content;
+            padding: 10px 20px;
+            background: Purple;
+            color: white;
+            family-font: Script;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 12px;
+            box-shadow: 0px 6px 12px rgba(0,0,0,0.2);
+            transition: 0.3s;
+        }
+

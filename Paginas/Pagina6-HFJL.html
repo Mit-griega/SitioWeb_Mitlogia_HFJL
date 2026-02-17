@@ -1,0 +1,83 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" type ="text/css" href="../Estilos/Estilo7-HFJL.css">
+    <title>Hera - Reina del Olimpo</title>
+
+</head>
+<body>
+
+<header>
+    <h1>👑 Hera 👑</h1>
+    <p>Reina del Olimpo y protectora del matrimonio</p>
+</header>
+
+<marquee>
+    Hera • Reina de los dioses • Matrimonio • Familia • Lealtad
+</marquee>
+
+<div class="contenedor">
+
+    <div class="columna" id="columnaHera">
+        <h2>Información</h2>
+        <p>
+            Hera es la diosa del matrimonio y la familia.
+            Protectora de la unión legítima y reina indiscutible del Olimpo.
+        </p>
+
+        <table>
+            <tr>
+                <th>Atributo</th>
+                <th>Detalle</th>
+            </tr>
+            <tr>
+                <td>Dominio</td>
+                <td>Matrimonio</td>
+            </tr>
+            <tr>
+                <td>Símbolo</td>
+                <td>Pavo real 🦚</td>
+            </tr>
+            <tr>
+                <td>Título</td>
+                <td>Reina del Olimpo</td>
+            </tr>
+        </table>
+
+        <button onclick="activarAura()">Activar / Desactivar aura real</button>
+    </div>
+
+    <div class="columna" id="columnaMultimedia">
+        <h2>Multimedia</h2>
+
+        <div class="media">
+            <h3>Imágen</h3>
+            <img src="../Imagenes/Hera.JPG" width="360" height="640"/>
+        </div>
+
+        <div class="media">
+            <h3>Audio</h3>
+            <audio src="../Audios/Hera.mp3" controls="true" autoplay="flase">
+            </audio>
+        </div>
+    </div>
+
+</div>
+
+<a href="../Indice-HFJL.html">Indice de Mitología</a>
+
+<footer>
+    <p>👑 Página dedicada a Hera 👑<br>
+       Proyecto de ETE de Computación: Mitología Griega<br>
+       De: Hernández Flores Jimena Lilian</p>
+</footer>
+
+<script>
+    function activarAura() {
+        document.getElementById("columnaHera").classList.toggle("aura");
+        document.getElementById("columnaMultimedia").classList.toggle("aura");
+    }
+</script>
+
+</body>
+</html>
